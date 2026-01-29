@@ -1,0 +1,9 @@
+body{
+    background: rgb(142, 142, 218);
+}
+
+.text {
+    color: brown;
+    text-align: center;
+    font-size: 40px;
+}
